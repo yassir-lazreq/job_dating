@@ -1,5 +1,9 @@
 # job Dating framework
 
+## Overview
+
+Provides routing, templating, authentication, input validation, and secure PDO prepared statements as a minimal foundation.
+
 A lightweight PHP MVC framework for building job dating applications.
 
 ## Features
